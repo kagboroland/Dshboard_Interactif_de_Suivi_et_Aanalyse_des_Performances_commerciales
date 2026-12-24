@@ -1,0 +1,6 @@
+relationship 676f056b-905b-4e4a-9911-361ccc58e524
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: Pays_Ville.Produit
+	toColumn: 'Exercice achevé'.Produit
+

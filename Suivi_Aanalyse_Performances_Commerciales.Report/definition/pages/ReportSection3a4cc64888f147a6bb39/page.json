@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "ReportSection3a4cc64888f147a6bb39",
+  "displayName": "Essai",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280
+}

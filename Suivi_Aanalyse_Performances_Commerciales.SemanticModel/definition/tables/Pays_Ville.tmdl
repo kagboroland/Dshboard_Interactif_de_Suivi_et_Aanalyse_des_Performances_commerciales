@@ -1,0 +1,42 @@
+table Pays_Ville
+	lineageTag: e1c239c7-8f3e-495a-9d42-83230547d2be
+
+	column Produit
+		dataType: string
+		lineageTag: 09c80a9d-1eae-47c9-8b99-4b2d8346e931
+		summarizeBy: none
+		sourceColumn: Produit
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pays
+		dataType: string
+		lineageTag: 0ffd09a3-33c5-4f3d-acf8-ff049c6038f1
+		dataCategory: Country
+		summarizeBy: none
+		sourceColumn: Pays
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ville
+		dataType: string
+		lineageTag: fac6c619-0d26-462d-a528-125e2214e686
+		dataCategory: City
+		summarizeBy: none
+		sourceColumn: Ville
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Pays_Ville = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\PC\Downloads\exercice6.xlsx"), null, true),
+				    Pays_Ville_Sheet = Source{[Item="Pays_Ville",Kind="Sheet"]}[Data],
+				    #"Type modifié" = Table.TransformColumnTypes(Pays_Ville_Sheet,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}}),
+				    #"En-têtes promus" = Table.PromoteHeaders(#"Type modifié", [PromoteAllScalars=true])
+				in
+				    #"En-têtes promus"
+
+	annotation PBI_ResultType = Table
+

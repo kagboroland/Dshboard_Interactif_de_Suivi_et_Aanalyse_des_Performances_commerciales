@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Suivi_Aanalyse_Performances_Commerciales"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "14bc5152-b090-4ac8-8aff-2e11918d39d8"
+  }
+}

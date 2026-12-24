@@ -1,0 +1,96 @@
+table 'Exercice achevé'
+	lineageTag: ad6d6313-0517-4121-a7ce-d07ea7762bc8
+
+	measure 'TVA 10%' = (SUM('Exercice achevé'[Total])-21047.448)*1.1
+		formatString: 0
+		lineageTag: 279de42c-9afb-49da-8c45-e56789b442f7
+
+	column Produit
+		dataType: string
+		lineageTag: 193b40cc-3eee-4778-830d-c5f6c7ac995e
+		summarizeBy: none
+		sourceColumn: Produit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Prix(par unité)'
+		dataType: double
+		lineageTag: 8b1b1f95-ea0e-407e-ba2a-d4014ea77c92
+		summarizeBy: sum
+		sourceColumn: Prix(par unité)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Rabais 3%(par unité)'
+		dataType: double
+		lineageTag: 0ab5ed6f-e012-4d86-8d99-7a1e2273588d
+		summarizeBy: sum
+		sourceColumn: Rabais 3%(par unité)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Prix net(par unité)'
+		dataType: double
+		lineageTag: 7a749745-9eff-491b-bee0-5c2cfe8c899c
+		summarizeBy: sum
+		sourceColumn: Prix net(par unité)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Quantité
+		dataType: int64
+		formatString: 0
+		lineageTag: e1a29a3d-cc35-4260-bcf0-8b46a421b5ba
+		summarizeBy: sum
+		sourceColumn: Quantité
+
+		annotation SummarizationSetBy = Automatic
+
+	column Total
+		dataType: double
+		formatString: #,0"FCFA";-#,0"FCFA";#,0"FCFA"
+		lineageTag: 830817f5-cafc-4194-8350-67f586eaa730
+		summarizeBy: sum
+		sourceColumn: Total
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"currencyCulture":"agq-CM"}
+
+	column Pays = RELATED(Pays_Ville[Pays])
+		lineageTag: 754fb8fa-62df-43b8-b7b7-9bfcae7f20fb
+		dataCategory: Country
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ville = RELATED(Pays_Ville[Ville])
+		lineageTag: ffef05ff-f20a-424c-84f4-dc34492f360c
+		dataCategory: City
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Exercice achevé' = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\PC\Downloads\exercice6.xlsx"), null, true),
+				    #"Exercice achevé_Sheet" = Source{[Item="Exercice achevé",Kind="Sheet"]}[Data],
+				    #"Type modifié" = Table.TransformColumnTypes(#"Exercice achevé_Sheet",{{"Column1", type text}, {"Column2", type any}, {"Column3", type any}, {"Column4", type any}, {"Column5", type any}, {"Column6", type any}, {"Column7", type any}, {"Column8", type any}, {"Column9", type any}, {"Column10", type any}, {"Column11", type any}, {"Column12", type any}}),
+				    #"Premières lignes supprimées" = Table.Skip(#"Type modifié",3),
+				    #"Dernières lignes supprimées" = Table.RemoveLastN(#"Premières lignes supprimées",5),
+				    #"En-têtes promus" = Table.PromoteHeaders(#"Dernières lignes supprimées", [PromoteAllScalars=true]),
+				    #"Type modifié1" = Table.TransformColumnTypes(#"En-têtes promus",{{"Produit", type text}, {"Prix#(lf)(par unité)", type number}, {"Rabais 3%#(lf)(par unité)", type number}, {"Prix net#(lf)(par unité)", type number}, {"Quantité", Int64.Type}, {"Total", type number}, {"Column7", type any}, {"Column8", type any}, {"Column9", type any}, {"Column10", type any}, {"Column11", type any}, {"Column12", type any}}),
+				    #"Colonnes supprimées" = Table.RemoveColumns(#"Type modifié1",{"Column7", "Column8", "Column9", "Column10", "Column11", "Column12"})
+				in
+				    #"Colonnes supprimées"
+
+	annotation PBI_ResultType = Table
+

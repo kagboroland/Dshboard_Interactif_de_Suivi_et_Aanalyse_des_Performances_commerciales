@@ -1,0 +1,502 @@
+cultureInfo fr-FR
+
+	linguisticMetadata =
+			{
+			  "Version": "3.5.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "exercice_achevé": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Exercice achevé"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "exercice achevé": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "exercice achevé": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "exercice_achevé.produit": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Exercice achevé",
+			          "ConceptualProperty": "Produit"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "produit": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "produit": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "exercice_achevé.prixpar_unité": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Exercice achevé",
+			          "ConceptualProperty": "Prix(par unité)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "prix(par unité)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "prix(par unité)": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "prix": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "prix": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "exercice_achevé.rabais_3par_unité": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Exercice achevé",
+			          "ConceptualProperty": "Rabais 3%(par unité)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "rabais 3%(par unité)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rabais 3%(par unité)": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "rabais 3%": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "rabais 3%": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "exercice_achevé.prix_netpar_unité": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Exercice achevé",
+			          "ConceptualProperty": "Prix net(par unité)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "prix net(par unité)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "prix net(par unité)": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "prix net": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "prix net": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "exercice_achevé.quantité": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Exercice achevé",
+			          "ConceptualProperty": "Quantité"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "quantité": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "quantité": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "exercice_achevé.total": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Exercice achevé",
+			          "ConceptualProperty": "Total"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total": {}
+			        },
+			        {
+			          "total": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "aggregate": {
+			            "Type": "Noun",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "LastModified": "2024-03-03T10:09:42.915Z"
+			          }
+			        },
+			        {
+			          "somme": {
+			            "LastModified": "2024-03-03T10:10:46.312Z"
+			          }
+			        },
+			        {
+			          "somme": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "nombre": {
+			            "LastModified": "2024-03-03T10:10:57.509Z"
+			          }
+			        },
+			        {
+			          "nombre": {
+			            "Type": "Noun",
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "overall": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        },
+			        {
+			          "collective": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "comprehensive": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "collection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "mass": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "whole": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "combination": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "exercice_achevé_has_total": {
+			      "Binding": {
+			        "ConceptualEntity": "Exercice achevé"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exercice_achevé": {
+			          "Target": {
+			            "Entity": "exercice_achevé"
+			          }
+			        },
+			        "exercice_achevé.total": {
+			          "Target": {
+			            "Entity": "exercice_achevé.total"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exercice_achevé"
+			            },
+			            "Object": {
+			              "Role": "exercice_achevé.total"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exercice_achevé_have_totals"
+			        }
+			      ]
+			    },
+			    "exercice_achevé_has_quantité": {
+			      "Binding": {
+			        "ConceptualEntity": "Exercice achevé"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exercice_achevé": {
+			          "Target": {
+			            "Entity": "exercice_achevé"
+			          }
+			        },
+			        "exercice_achevé.quantité": {
+			          "Target": {
+			            "Entity": "exercice_achevé.quantité"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exercice_achevé"
+			            },
+			            "Object": {
+			              "Role": "exercice_achevé.quantité"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exercice_achevé_have_quantité"
+			        }
+			      ]
+			    },
+			    "exercice_achevé_has_prix_netpar_unité": {
+			      "Binding": {
+			        "ConceptualEntity": "Exercice achevé"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exercice_achevé": {
+			          "Target": {
+			            "Entity": "exercice_achevé"
+			          }
+			        },
+			        "exercice_achevé.prix_netpar_unité": {
+			          "Target": {
+			            "Entity": "exercice_achevé.prix_netpar_unité"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exercice_achevé"
+			            },
+			            "Object": {
+			              "Role": "exercice_achevé.prix_netpar_unité"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exercice_achevé_have_prix_netpar_unité"
+			        }
+			      ]
+			    },
+			    "exercice_achevé_has_rabais_3par_unité": {
+			      "Binding": {
+			        "ConceptualEntity": "Exercice achevé"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exercice_achevé": {
+			          "Target": {
+			            "Entity": "exercice_achevé"
+			          }
+			        },
+			        "exercice_achevé.rabais_3par_unité": {
+			          "Target": {
+			            "Entity": "exercice_achevé.rabais_3par_unité"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exercice_achevé"
+			            },
+			            "Object": {
+			              "Role": "exercice_achevé.rabais_3par_unité"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exercice_achevé_have_rabais_3par_unité"
+			        }
+			      ]
+			    },
+			    "exercice_achevé_has_prixpar_unité": {
+			      "Binding": {
+			        "ConceptualEntity": "Exercice achevé"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exercice_achevé": {
+			          "Target": {
+			            "Entity": "exercice_achevé"
+			          }
+			        },
+			        "exercice_achevé.prixpar_unité": {
+			          "Target": {
+			            "Entity": "exercice_achevé.prixpar_unité"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exercice_achevé"
+			            },
+			            "Object": {
+			              "Role": "exercice_achevé.prixpar_unité"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exercice_achevé_have_prixpar_unité"
+			        }
+			      ]
+			    },
+			    "exercice_achevé_has_produit": {
+			      "Binding": {
+			        "ConceptualEntity": "Exercice achevé"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "exercice_achevé": {
+			          "Target": {
+			            "Entity": "exercice_achevé"
+			          }
+			        },
+			        "exercice_achevé.produit": {
+			          "Target": {
+			            "Entity": "exercice_achevé.produit"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "exercice_achevé"
+			            },
+			            "Object": {
+			              "Role": "exercice_achevé.produit"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "exercice_achevé_have_produits"
+			        }
+			      ]
+			    }
+			  }
+			}
+		contentType: json
+

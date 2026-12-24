@@ -1,0 +1,20 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-BJ
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation PBI_QueryOrder = ["Exercice achevé","Pays_Ville"]
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table DateTableTemplate_6d8a5f73-5326-4b79-9697-266b970fbdd0
+ref table 'Exercice achevé'
+ref table Pays_Ville
+
+ref cultureInfo fr-FR
+

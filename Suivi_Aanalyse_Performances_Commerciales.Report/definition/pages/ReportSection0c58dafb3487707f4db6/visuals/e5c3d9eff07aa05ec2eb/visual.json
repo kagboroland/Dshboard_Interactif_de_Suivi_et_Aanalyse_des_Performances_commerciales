@@ -1,0 +1,31 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "e5c3d9eff07aa05ec2eb",
+  "position": {
+    "x": 542.66009852216746,
+    "y": 78.916256157635473,
+    "z": 1000,
+    "height": 328.9655172413793,
+    "width": 719.11330049261085,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "qnaVisual",
+    "objects": {
+      "hiddenProperties": [
+        {
+          "properties": {
+            "savedUtterance": {
+              "expr": {
+                "Literal": {
+                  "Value": "'SUM(Total)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

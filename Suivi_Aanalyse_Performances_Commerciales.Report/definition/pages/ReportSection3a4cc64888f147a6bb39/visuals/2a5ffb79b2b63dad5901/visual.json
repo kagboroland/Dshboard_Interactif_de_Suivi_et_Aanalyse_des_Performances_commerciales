@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "2a5ffb79b2b63dad5901",
+  "position": {
+    "x": 490.57268722466961,
+    "y": 80.0704845814978,
+    "z": 1000,
+    "height": 208.63436123348018,
+    "width": 299.98237885462555,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Exercice achevé"
+                    }
+                  },
+                  "Property": "TVA 10%"
+                }
+              },
+              "queryRef": "Exercice achevé.TVA 10%",
+              "nativeQueryRef": "TVA 10%"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Exercice achevé"
+                  }
+                },
+                "Property": "TVA 10%"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
